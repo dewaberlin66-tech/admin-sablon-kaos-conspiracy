@@ -1,0 +1,6 @@
+{
+  "name": "Toko Sablon Kaos CONSPIRACY",
+  "description": "Aplikasi e-commerce pelanggan resmi CONSPIRACY SCREEN PRINTING dengan dukungan offline PWA, keranjang permanen, pelacakan pesanan, dan integrasi aman ke sistem Admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

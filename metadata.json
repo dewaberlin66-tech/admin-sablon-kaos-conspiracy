@@ -1,0 +1,6 @@
+{
+  "name": "Admin Sablon Kaos Conspiracy",
+  "description": "Portal Admin resmi CONSPIRACY SCREEN PRINTING untuk mengelola produk kaos & jasa sablon, 9 tahap produksi pesanan, data pelanggan, banner promo, dan sinkronisasi katalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
